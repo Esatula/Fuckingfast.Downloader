@@ -1,0 +1,3 @@
+customtkinter
+undetected-chromedriver
+selenium
